@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Desenvolvimento Backend - Vitor</title>
+  <style>
+    :root {
+      font-family: Arial, sans-serif;
+      color: #333;
+      background: #f5f7fb;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      background: linear-gradient(180deg, #eef2f7 0%, #fff 100%);
+    }
+    header {
+      width: 100%;
+      background: #1c6dd0;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    main {
+      width: min(1100px, 100%);
+      padding: 30px 20px 60px;
+    }
+    .intro {
+      max-width: 760px;
+      margin: 0 auto 30px;
+      text-align: center;
+    }
+    .intro h1 {
+      margin: 0 0 16px;
+      font-size: clamp(2rem, 3vw, 3rem);
+      line-height: 1.1;
+    }
+    .intro p {
+      margin: 0;
+      color: #5f6d7a;
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+    .grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+    .card {
+      background: #fff;
+      padding: 22px;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(23, 43, 77, 0.08);
+      transition: transform .2s ease, box-shadow .2s ease;
+      text-decoration: none;
+      color: inherit;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(23, 43, 77, 0.14);
+    }
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 1.25rem;
+    }
+    .card p {
+      margin: 0;
+      color: #5f6d7a;
+      line-height: 1.6;
+      font-size: 0.96rem;
+    }
+    footer {
+      width: 100%;
+      text-align: center;
+      padding: 20px 10px 30px;
+      color: #515b65;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Desenvolvimento Backend - Vitor</h1>
+    <p>Central de navegação para os exercícios e exemplos da disciplina.</p>
+  </header>
+  <main>
+    <section class="intro">
+      <p>Explore os conteúdos organizados por tema: arrays, estruturas condicionais, operadores, aulas e exercícios.</p>
+    </section>
+    <section class="grid">
+      <a class="card" href="arrays/atividades.php">
+        <h2>Arrays</h2>
+        <p>Exercícios e práticas sobre arrays em PHP.</p>
+      </a>
+      <a class="card" href="aula%2001/index.php">
+        <h2>Aula 01</h2>
+        <p>Primeiros exemplos de PHP e estrutura de arquivos para aula.</p>
+      </a>
+      <a class="card" href="Estrutura%20condicinal/condicinal.php">
+        <h2>Estrutura condicional</h2>
+        <p>Programação condicional para tomar decisões no código.</p>
+      </a>
+      <a class="card" href="Operadores/index.php">
+        <h2>Operadores</h2>
+        <p>Operadores aritméticos e lógicos usados nos exercícios.</p>
+      </a>
+      <a class="card" href="exercicios/ex1.php">
+        <h2>Exercícios</h2>
+        <p>Lista de exercícios básicos de PHP para praticar.</p>
+      </a>
+      <a class="card" href="exercicios%20avaliativos/ex.php">
+        <h2>Exercícios avaliativos</h2>
+        <p>Atividades avaliativas para reforçar o aprendizado.</p>
+      </a>
+    </section>
+  </main>
+  <footer>
+    Feito para facilitar a navegação pelos conteúdos de backend em PHP.
+  </footer>
+</body>
+</html>>
